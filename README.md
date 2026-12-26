@@ -1,6 +1,6 @@
 <h1 align="center">Agent Vault</h1>
 
-> **Archived.** I'm not working on this project anymore.
+> **Archived.** I got this as far as 1.0.0-beta.3, a test build for my own Mac, and stopped there in October 2026.
 
 <p align="center">
   <strong>A Mac app that shows what your AI coding agents have installed and remembered</strong>
