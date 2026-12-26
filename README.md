@@ -1,23 +1,27 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/macOS-26%2B-f5a542?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 26+" height="36">
-</p>
-
 <h1 align="center">Agent Vault</h1>
 
+> **Archived.** I'm not working on this project anymore.
+
 <p align="center">
-  A native macOS inventory for four local agent environments: Claude Code, Codex, Antigravity, and Nous Research's Hermes Agent.
+  <strong>A Mac app that shows what your AI coding agents have installed and remembered</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/oliverames/agent-vault/actions/workflows/ci.yml"><img src="https://github.com/oliverames/agent-vault/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/oliverames/agent-vault/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/oliverames/agent-vault/ci.yml?style=flat-square&color=f5a542&label=CI" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f5a542?style=flat-square" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/macOS-26%2B-f5a542?style=flat-square&logo=apple&logoColor=white" alt="macOS 26+">
   <img src="https://img.shields.io/badge/Swift-6-f5a542?style=flat-square&logo=swift&logoColor=white" alt="Swift 6">
   <img src="https://img.shields.io/badge/Apple_silicon-arm64-f5a542?style=flat-square" alt="Apple silicon">
+  <a href="https://www.buymeacoffee.com/oliverames">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee">
+  </a>
 </p>
 
-Agent Vault scans the directories these tools actually use and puts the results in one searchable window. It recognizes skills, MCP configuration, plugin and marketplace manifests, runtime settings, instruction files, work logs, `.remember` buffers, and memory stores. The Coverage view groups related capabilities across runtimes, while Operations can create readable exports or restore backups.
+---
 
-Version `1.0.0-beta.3` is intended for personal testing on macOS 26. The coverage matrix remains read-only until Agent Vault can model runtime precedence safely.
+Agent Vault is a native macOS inventory for four local agent environments: Claude Code, Codex, Antigravity, and Nous Research's Hermes Agent. It scans the directories these tools actually use and puts the results in one searchable window. It recognizes skills, MCP configuration, plugin and marketplace manifests, runtime settings, instruction files, work logs, `.remember` buffers, and memory stores. The Coverage view groups related capabilities across runtimes, while Operations can create readable exports or restore backups.
+
+Version `1.0.0-beta.3` is intended for personal testing on macOS 26. The coverage matrix remains read-only until Agent Vault can model runtime precedence safely. To try it, see [Build and run](#build-and-run).
 
 ## Privacy comes first
 
@@ -100,4 +104,23 @@ scripts/                Build, package, and release verification
 - Collapse duplicate dual-host marketplace entries.
 - Evaluate a local CodeMirror editor without weakening conflict protection.
 
-Agent Vault is available under the [MIT License](LICENSE). It was built by [Oliver Ames](https://ames.consulting).
+## License
+
+Agent Vault is available under the [MIT License](LICENSE).
+
+---
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/oliverames">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee">
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    Built by <a href="https://ames.consulting">Oliver Ames</a> in Vermont
+    &bull; <a href="https://github.com/oliverames">GitHub</a>
+    &bull; <a href="https://linkedin.com/in/oliverames">LinkedIn</a>
+    &bull; <a href="https://bsky.app/profile/oliverames.bsky.social">Bluesky</a>
+  </sub>
+</p>
